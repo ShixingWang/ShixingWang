@@ -7,8 +7,8 @@ AKA @MountAye
 - **Gillespie-Python**(WIP) — Stochastic Simulation Framework
 - [**Organelle-Measure**](https://github.com/ShixingWang/organelle-measure) — Microscopy Image-Analysis Pipeline
 - **Edge-Based Full-Stack Web Design & Development**
-  + Server side generated (SSG) [blog](https://blog.mountaye.com)
-  + Client side rendered (CSR) [forum](https://dojo.mountaye.com) 
+  + Server side generated (SSG) [**blog**](https://blog.mountaye.com)
+  + Client side rendered (CSR) [**forum**](https://dojo.mountaye.com) 
 
 ## PROFESSIONAL SUMMARY
 
@@ -24,7 +24,12 @@ quantitative and software development capabilities.
 
 - *Programming & Software Development*: Python, JavaScript, SQL, Git, Poetry, Jupyter, React, Next.js
 - *Scientific Computing*: NumPy, SciPy, pandas, Matplotlib, Plotly, PyTorch
-- *Computational Methods*: Stochastic simulation (Gillespie SSA), Bayesian inference, Principal component analysis (PCA), statistical analysis, numerical modeling, Monte Carlo methods, nonlinear dynamics
+- *Computational Methods*:
+  + Stochastic simulation (Gillespie SSA),
+  + Principal component analysis (PCA),
+  + Bayesian inference,
+  + (Markov chain) Monte Carlo simulation,
+  + nonlinear dynamics
 - *Image Analysis & Machine Learning*: Image processing, segmentation, spectral unmixing, scikit-image, ImageJ, ilastik, YeaZ
 - *Experimental & Biological Techniques*: Fluorescence microscopy, confocal microscopy, hyperspectral imaging, microbial and eukaryotic cell culture, PCR, Gibson Assembly, homologous recombination
 - *Data & Infrastructure*: TIFF, ND2, HDF5, OME-XML, Bio-Formats, SQLite, Cloudflare D1
